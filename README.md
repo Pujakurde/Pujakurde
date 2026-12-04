@@ -14,10 +14,6 @@
   📍 Pune, Maharashtra, India 🇮🇳
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pujakurde&style=flat-square&color=0e75b6" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Pujakurde?label=Followers&style=flat-square&color=0e75b6" alt="GitHub followers" />
-</p>
 
 ---
 
